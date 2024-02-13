@@ -59,13 +59,19 @@ The admin user can create "products" and it will be stored here.
 The resources schema:
 #+BEGIN_SRC json
 {
-    "Introduction & Resources": [
-        { title: "Course Introduction", type: "mp4", url: "https://fuck.mp4", metadata: {
-            length: 10000,
-            size: '54mb',
-        } },
-    ]
+  "Introduction & Resources": [
+    {
+      "title": "Course Introduction",
+      "type": "mp4",
+      "url": "https://fuck.mp4",
+      "metadata": {
+        "length": 10000,
+        "size": "54mb"
+      }
+    }
+  ]
 }
+
 #+END_SRC
 
 ** Tag
