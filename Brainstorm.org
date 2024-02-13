@@ -9,7 +9,6 @@
 - Authentication - Google, Github, Magic Links
 - Payment - Stripe
 - Video streaming
-- Golang
 - Kafka, Grafana, Prometheus, Microservices, Redis
 - Caching, PostgreSQL, SES, S3
 
