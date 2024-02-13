@@ -17,7 +17,7 @@
 
 * Others
 - Monorepo
-- Types package generated from golang
+
 * Schema
 ** Users
 | id | username | role   | email              |
