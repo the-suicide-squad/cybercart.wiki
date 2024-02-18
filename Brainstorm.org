@@ -46,6 +46,11 @@
 |----+---------|
 |  1 |       1 |
 
+** Magic link tokens
+| id | user_id | token |
+|----+---------|-------|
+|  1 |       1 | 123   |
+
 ** Products
 The admin user can create "products" and it will be stored here.
 - name
